@@ -10,7 +10,7 @@ public class TrayAppContext : ApplicationContext
         _config = DeviceConfig.Load();
         _trayIcon = new NotifyIcon
         {
-            Icon = SystemIcons.Shield,
+            Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath) ?? SystemIcons.Shield,
             Text = "블루투스 기기 토글",
             Visible = true,
         };

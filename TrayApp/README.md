@@ -66,6 +66,10 @@ dotnet publish -c Release -r win-x64 --self-contained true -p:PublishSingleFile=
 
 ## 아이콘 교체
 
-기본값은 시스템 방패 아이콘(`SystemIcons.Shield`)이다. 원하는 `.ico` 파일을 프로젝트에 추가하고
-`TrayAppContext.cs`의 `Icon = SystemIcons.Shield` 부분과 `.csproj`의 `ApplicationIcon` 속성을
-바꾸면 된다.
+`app.ico`(블루투스 로고 + 톱니바퀴 배지)가 exe 파일 아이콘과 트레이 아이콘 양쪽에 쓰인다.
+바꾸고 싶으면 `app.ico`를 원하는 아이콘으로 교체하면 끝이다 — `.csproj`의 `ApplicationIcon`이
+exe 파일 아이콘을 설정하고, `TrayAppContext.cs`는 `Icon.ExtractAssociatedIcon(Application.ExecutablePath)`로
+그 아이콘을 그대로 읽어와 트레이에 쓴다.
+
+`TrayApp/_IconGen`은 `app.ico`를 코드로 그려서 생성한 스크립트다(여러 해상도를 하나의 .ico로 묶는 과정 포함).
+직접 그린 아이콘을 다시 생성/수정하고 싶을 때 참고하면 된다.
