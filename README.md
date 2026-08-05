@@ -3,6 +3,14 @@
 
 ---
 
+## 트레이 앱 버전 (PowerShell 없이 사용하기)
+
+PowerShell 스크립트/바로가기 설정이 번거롭다면, 트레이 아이콘 클릭 한 번으로 토글되는
+Windows 앱 버전을 [`TrayApp/`](TrayApp/) 에서 빌드해 쓸 수 있다. 콘솔 창 없이 동작하고,
+기기 추가도 GUI에서 목록을 보고 고르면 된다. 자세한 내용은 [TrayApp/README.md](TrayApp/README.md) 참고.
+
+---
+
 ## 사용 방법
 
 1. 만들고 싶은 기기의 MAC주소를 ps1 파일 맥주소 입력란에 기입
