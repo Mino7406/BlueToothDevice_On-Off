@@ -1,0 +1,12 @@
+{
+  "devices": [
+    {
+      "name": "Headset",
+      "mac": "5C521E881F5C"
+    },
+    {
+      "name": "Controller",
+      "mac": "AA11BB22CC33"
+    }
+  ]
+}
