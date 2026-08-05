@@ -33,6 +33,8 @@ Windows 앱 버전을 [`TrayApp/`](TrayApp/) 에서 빌드해 쓸 수 있다. �
 
 ## 사용 방법
 
+> MAC 주소를 아직 모른다면 아래 "MAC 주소 확인 방법" 참조.
+
 ### 방법 1) 스크립트에 기본 MAC 넣기
 1. `ToggleBlueTooth_Device.ps1`의 `$DefaultMac = ""` 에 대상 MAC 입력
    (예: `$DefaultMac = "5C521E881F5C"`)
@@ -49,6 +51,17 @@ Windows 앱 버전을 [`TrayApp/`](TrayApp/) 에서 빌드해 쓸 수 있다. �
 powershell.exe -ExecutionPolicy Bypass -File "C:\경로\ToggleBlueTooth_Device.ps1" -Mac "5C:52:1E:88:1F:5C"
 ```
 헤드셋용 아이콘, 컨트롤러용 아이콘 등 여러 개를 하나의 스크립트로 만들 수 있다.
+
+---
+
+## MAC 주소 확인 방법
+
+1. 장치 관리자 열기 (Win + X → 장치 관리자)
+2. Bluetooth 카테고리 확장
+3. 해당 장치 우클릭 → 속성
+4. 자세히 탭 → 속성에서 **장치 인스턴스 경로** 또는 **하드웨어 ID** 선택
+5. 예) `BTHENUM\Dev_5C521E881F5C` 중 끝 12자리 `5C521E881F5C` 를 복사해 입력
+   (콜론 붙은 형태로 넣어도 자동 정리됨)
 
 ---
 
@@ -109,14 +122,3 @@ Register-ScheduledTask -TaskName "BtToggle_MyDevice" -Action $action -Principal 
 ```
 schtasks /run /tn "BtToggle_MyDevice"
 ```
-
----
-
-## MAC 주소 확인 방법
-
-1. 장치 관리자 열기 (Win + X → 장치 관리자)
-2. Bluetooth 카테고리 확장
-3. 해당 장치 우클릭 → 속성
-4. 자세히 탭 → 속성에서 **장치 인스턴스 경로** 또는 **하드웨어 ID** 선택
-5. 예) `BTHENUM\Dev_5C521E881F5C` 중 끝 12자리 `5C521E881F5C` 를 복사해 입력
-   (콜론 붙은 형태로 넣어도 자동 정리됨)
