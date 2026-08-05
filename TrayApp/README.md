@@ -13,6 +13,17 @@ Windows 앱. .NET 8 / WinForms로 작성됐고, 빌드하면 실행 파일 하�
 
 ---
 
+## 다운로드 (빌드 없이 바로 쓰기)
+
+[Releases 페이지](https://github.com/Mino7406/BlueToothDevice_On-Off/releases/latest)에서
+`BtTrayToggle.exe`를 받으면 된다. .NET 런타임이 내장된 단일 파일이라 별도 설치 없이 바로 실행된다.
+
+> 서명되지 않은 exe라 처음 실행하면 **"Windows에서 PC를 보호했습니다"(SmartScreen)** 경고가 뜰 수 있다.
+> **추가 정보** → **실행** 을 누르면 실행된다. (직접 빌드한 exe에서는 보통 뜨지 않고,
+> 인터넷에서 내려받은 파일에만 붙는 표시(Mark of the Web) 때문에 나타나는 경고다.)
+
+---
+
 ## 빌드하기
 
 .NET 8 SDK 필요 (https://dotnet.microsoft.com/download/dotnet/8.0).

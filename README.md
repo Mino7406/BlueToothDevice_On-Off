@@ -26,8 +26,10 @@ PC에 페어링된 블루투스 기기 중 **원하는 기기만** 한 번의 �
 ## 트레이 앱 버전 (PowerShell 없이 사용하기)
 
 PowerShell 스크립트/바로가기 설정이 번거롭다면, 트레이 아이콘 클릭 한 번으로 토글되는
-Windows 앱 버전을 [`TrayApp/`](TrayApp/) 에서 빌드해 쓸 수 있다. 콘솔 창 없이 동작하고,
-기기 추가도 GUI에서 목록을 보고 고르면 된다. 자세한 내용은 [TrayApp/README.md](TrayApp/README.md) 참고.
+Windows 앱 버전을 쓸 수 있다. 콘솔 창 없이 동작하고, 기기 추가도 GUI에서 목록을 보고 고르면 된다.
+
+- **바로 다운로드**: [Releases 페이지](https://github.com/Mino7406/BlueToothDevice_On-Off/releases/latest)에서 `BtTrayToggle.exe` 받기 (설치 불필요, 더블클릭 실행)
+- **직접 빌드**: [`TrayApp/`](TrayApp/) 소스 + [TrayApp/README.md](TrayApp/README.md) 참고
 
 ---
 
