@@ -1,4 +1,4 @@
-﻿# BlueToothDevice_On-Off
+﻿# BtTrayToggle
 
 PC에 페어링된 블루투스 기기 중 **원하는 기기만** 한 번의 클릭으로 켜고/끄는 PowerShell 토글 스크립트.
 
@@ -33,7 +33,7 @@ Windows 앱 버전을 쓸 수 있다. 콘솔 창 없이 동작하고, 기기 추
 
 ---
 
-## 사용 방법
+## PowerShell 스크립트 사용 방법
 
 > MAC 주소를 아직 모른다면 아래 "MAC 주소 확인 방법" 참조.
 
